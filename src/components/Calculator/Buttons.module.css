@@ -1,0 +1,45 @@
+:root {
+  --specialBtnColor: rgba(25, 55, 91, 0.734);
+  --specialBtnHoverColor: rgba(0, 43, 95, 0.881);
+}
+
+.buttonKeys {
+  margin-top: 20px;
+  gap: 10px;
+  display: flex;
+  flex-basis: 24%;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.buttonKeys :nth-child(-n + 3),
+.buttonKeys :nth-child(n + 4):nth-child(4n) {
+  background-color: var(--specialBtnColor);
+  border: none;
+}
+
+.buttonKeys :nth-child(-n + 3):hover,
+.buttonKeys :nth-child(n + 4):nth-child(4n):hover {
+  background-color: var(--specialBtnHoverColor);
+}
+
+.buttonKeys :nth-last-child(2) {
+  background-color: rgb(120, 154, 219);
+  color: #222;
+  font-size: 24px;
+}
+
+.buttonKeys :nth-last-child(2):hover {
+  background-color: rgb(113, 141, 194);
+  color: #222;
+}
+
+.buttonKeys :nth-child(16) {
+  font-size: 24px;
+}
+
+.btn {
+  width: 22%;
+  height: 55px;
+  font-size: 18px;
+}
